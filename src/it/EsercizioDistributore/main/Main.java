@@ -29,7 +29,7 @@ public class Main {
 	         
 	            int scelta = scanner.nextInt();
 
-	            if (scelta == 4) {
+	            if (scelta == 5) {
 	                System.out.println("Arrivederci!");
 	                break;
 	            }
