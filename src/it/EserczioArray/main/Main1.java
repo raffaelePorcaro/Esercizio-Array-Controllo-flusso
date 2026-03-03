@@ -10,7 +10,8 @@ public class Main1 {
 
 		int [] array = new int [5];
 		System.out.println("Inserisi la prima posizione 0 dell array");
-		array[0] = scanner.nextInt();;
+		array[0] = scanner.nextInt();
+		
 		int massimo = array[0];
 		int minimo = array[0];
 		
@@ -26,6 +27,7 @@ public class Main1 {
 				}
 
 		}
+		
 		System.out.println("__________________________________________");
 		System.out.println("Il valore massimo dell'array è:" + massimo);
 		System.out.println("Il valore minimo dell'array è:"  + minimo);
